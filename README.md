@@ -1,5 +1,5 @@
-
-🌍 PLANDORA – Smart Tour Planner
+9
+🌍 PLANORA – Smart Tour Planner
 
 AI-Powered Travel Planning Web Application
 
@@ -7,11 +7,11 @@ PLANDORA is an AI-powered travel planning web application designed to simplify t
 
 🚀 Live Demo
 
-"Visit PLANDORA" (https://smart-tour-planner.vercel.app)
+"Visit PLANORA" (https://smart-tour-planner.vercel.app)
 
 ✨ Project Overview
 
-PLANDORA – Smart Tour Planner is a web-based application developed to provide a convenient travel planning experience with an intuitive user interface.
+PLANORA – Smart Tour Planner is a web-based application developed to provide a convenient travel planning experience with an intuitive user interface.
 
 🛠️ Technologies Used
 
@@ -33,11 +33,11 @@ PLANDORA – Smart Tour Planner is a web-based application developed to provide 
 
 1. Clone the repository:
    
-   git clone https://github.com/yashpatil9981/PLANDORA-Smart-Tour-Planner.git
+   git clone https://github.com/yashpatil9981/PLANORA-Smart-Tour-Planner.git
 
 2. Navigate to the project folder:
    
-   cd PLANDORA-Smart-Tour-Planner
+   cd PLANORA-Smart-Tour-Planner
 
 3. Install dependencies:
    
@@ -53,7 +53,7 @@ PLANDORA – Smart Tour Planner is a web-based application developed to provide 
 
 📂 Project Structure
 
-PLANDORA-Smart-Tour-Planner/
+PLANORA-Smart-Tour-Planner/
 │
 ├── app/
 ├── public/
@@ -75,7 +75,7 @@ Live Demo: https://smart-tour-planner.vercel.app
 Yash Patil
 
 - GitHub: https://github.com/yashpatil9981
-- Project: PLANDORA – Smart Tour Planner
+- Project: PLANORA – Smart Tour Planner
 
 ---
 
